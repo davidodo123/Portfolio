@@ -60,3 +60,16 @@ Leyenda: `[x]` hecho · `[ ]` pendiente · `[/]` empezado · `[-]` descartado
 - [x] Quitar "☞" del subtítulo
 - [x] `prefers-reduced-motion` también en el CSS (entradas, transiciones y cursor)
 - [x] Borrar los PNG que la web ya no usaba (~13 MB)
+
+## Fase 4 · Rediseño "hub" (rama `rediseno`)
+Copia de la versión anterior: rama `clasica` en GitHub.
+- [x] Intro con caleidoscopio hecho con capturas de mis proyectos y botón Entrar (una vez por sesión)
+- [x] Portada: nombre gigante sobre un círculo que va enseñando los proyectos, anillo de texto girando y último push de GitHub en directo
+- [x] Historia en 4 capítulos fijados al hacer scroll (olivo, circuito, webs, apps) → [[Decisiones#Rediseño hub]]
+- [x] Aptitudes en órbita con iconos reales (Simple Icons) y filtro por grupos
+- [x] Proyectos: túnel en 3D al hacer scroll e índice con imagen que sigue al ratón
+- [x] Página propia para cada proyecto (`#/p/<id>`) con transición circular
+- [x] Muro de webs, trayectoria horizontal, actividad de GitHub, contacto y menú a pantalla completa
+- [x] Todo el contenido en `js/datos.js` (español e inglés); `en.html` se genera con `node herramientas/en.mjs`
+- [x] Versión quieta con `prefers-reduced-motion` y versión plana en el móvil para la trayectoria
+- [ ] David revisa la vista previa y decide si pasa a producción (merge de `rediseno` a `main`)
