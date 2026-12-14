@@ -46,3 +46,17 @@ Leyenda: `[x]` hecho · `[ ]` pendiente · `[/]` empezado · `[-]` descartado
 - [x] Versión en inglés del portfolio (`en.html`, botón ES/EN en el menú) → [[Decisiones#Versión en inglés]]
 - [x] Gráfico de Precios-ML también en inglés (`precios-ml-en.png`, generado con `grafico_portfolio.py` del repo Precios-ML)
 - [ ] CV en inglés actualizado (el de 2025 dice B1 y no tiene Desguace Suspiro); hasta entonces en.html enlaza el CV en español
+
+## Fase 3 · Revisión de diciembre
+- [x] LinkedIn en la portada, en Contacto (en lugar de Ubicación) y en el pie
+- [x] Proyecto 04: aforo-ml (ML en producción con MLflow, FastAPI y Docker), con captura de la demo → [[Decisiones#Revisión de diciembre]]
+- [x] Formación: prácticas de despliegue (Docker, Nginx, API key) y pipeline IoT en tiempo real (Flink)
+- [x] Habilidades: LightGBM, MLflow, FastAPI, Docker y Nginx
+- [x] Trayectoria: la cifra "G" pasa a "3 apps desplegadas"; 25+ tecnologías y 4 proyectos con IA y ML
+- [x] Quitar la edad escrita a mano ("22 años")
+- [x] Móvil: el email ya no saca la tarjeta de Contacto de la pantalla
+- [x] Meta description, Open Graph (`og.png`, `og-en.png`), favicon y apple-touch-icon
+- [x] Fuente Inter alojada en `fonts/` en lugar de Segoe UI
+- [x] Quitar "☞" del subtítulo
+- [x] `prefers-reduced-motion` también en el CSS (entradas, transiciones y cursor)
+- [x] Borrar los PNG que la web ya no usaba (~13 MB)

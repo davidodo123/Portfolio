@@ -4,7 +4,22 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>David Santiago — Desarrollador · IA aplicada y datos · Granada</title>
-<link rel="stylesheet" href="styles.css?v=24"/>
+<meta name="description" content="David Santiago Bermúdez, desarrollador de IA aplicada y datos en Granada. Apps con IA que se puede comprobar, modelos de machine learning en producción (FastAPI, Docker, MLflow) y experiencia en empresa."/>
+<link rel="canonical" href="https://portfoliodsb.vercel.app/"/>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<meta name="theme-color" content="#f3f0e8"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="es_ES"/>
+<meta property="og:url" content="https://portfoliodsb.vercel.app/"/>
+<meta property="og:title" content="David Santiago — Desarrollador · IA aplicada y datos · Granada"/>
+<meta property="og:description" content="David Santiago Bermúdez, desarrollador de IA aplicada y datos en Granada. Apps con IA que se puede comprobar, modelos de machine learning en producción (FastAPI, Docker, MLflow) y experiencia en empresa."/>
+<meta property="og:image" content="https://portfoliodsb.vercel.app/og.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="stylesheet" href="styles.css?v=25"/>
 <link rel="alternate" hreflang="en" href="en.html"/>
 <!-- Iconos sin bloquear el primer pintado -->
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin/>
@@ -41,7 +56,6 @@
       <div class="hero-name-block" data-reveal data-delay="1">
         <h1 class="hero-name">David<br/>Santiago<span>.</span></h1>
         <div class="hero-role">
-          <span class="hero-role-arrow">☞</span>
           Desarrollador · IA aplicada y datos · Granada
         </div>
       </div>
@@ -63,6 +77,7 @@
         <div class="hero-links">
           <a href="https://github.com/davidodo123" target="_blank">GitHub</a>
           <a href="https://mail.google.com/mail/?view=cm&to=davidsantiagoybermudez@gmail.com" target="_blank">Gmail</a>
+          <a href="https://www.linkedin.com/in/david-santiago-b46343368" target="_blank" rel="noopener">LinkedIn</a>
           <a href="#contacto">Contacto</a>
         </div>
       </div>
@@ -118,7 +133,7 @@
     </div>
     <div class="sobre-content" data-reveal data-delay="2">
       <h2>Soy David,<br/>desarrollador de IA<br/>aplicada en <span>Granada.</span></h2>
-      <p>22 años. Bachiller de Ciencias, dos años de Ingeniería Electrónica en la UJA y DAW en el IES Zaidín Vergeles, donde ahora estudio el nuevo <strong style="color:var(--ink)">Curso de Especialización en Instalación, Despliegue y Explotación de Sistemas de IA</strong>, uno de los primeros de España. A la vez curso el <strong style="color:var(--ink)">Máster online en IA y Big Data de ILERNA</strong>. Tengo el <strong style="color:var(--ink)">Google AI Professional Certificate</strong> (Coursera). Me pasé al desarrollo por vocación: quiero construir cosas reales, no solo estudiarlas.</p>
+      <p>Bachiller de Ciencias, dos años de Ingeniería Electrónica en la UJA y DAW en el IES Zaidín Vergeles, donde ahora estudio el nuevo <strong style="color:var(--ink)">Curso de Especialización en Instalación, Despliegue y Explotación de Sistemas de IA</strong>, uno de los primeros de España. A la vez curso el <strong style="color:var(--ink)">Máster online en IA y Big Data de ILERNA</strong>. Tengo el <strong style="color:var(--ink)">Google AI Professional Certificate</strong> (Coursera). Me pasé al desarrollo por vocación: quiero construir cosas reales, no solo estudiarlas.</p>
       <p>He hecho prácticas en <strong style="color:var(--ink)">dos empresas reales de Granada</strong>: bases de datos SQL en producción, WordPress desde el servidor, migración a Laravel con Blade, automatizaciones con cron, chatbots y <strong style="color:var(--ink)">procesos automatizados con IA (OpenCode)</strong>. No solo teoría.</p>
       <p>Programo con <strong style="color:var(--ink)">Next.js, React y TypeScript</strong>, uso <strong style="color:var(--ink)">Supabase (PostgreSQL + pgvector)</strong> como backend y despliego en <strong style="color:var(--ink)">Vercel</strong>. Me gusta seguir aprendiendo: siempre tengo algo nuevo entre manos.</p>
       <div class="skills-list">
@@ -140,6 +155,11 @@
         <span class="skill-pill">Python</span>
         <span class="skill-pill">pandas</span>
         <span class="skill-pill">scikit-learn</span>
+        <span class="skill-pill">LightGBM</span>
+        <span class="skill-pill">MLflow</span>
+        <span class="skill-pill">FastAPI</span>
+        <span class="skill-pill">Docker</span>
+        <span class="skill-pill">Nginx</span>
         <span class="skill-pill">Cron / CLI</span>
         <span class="skill-pill">Diseño web</span>
         <span class="skill-pill">Git & GitHub</span>
@@ -153,7 +173,7 @@
             <div class="learning-icon"><i class="fa-solid fa-chart-line"></i></div>
             <div>
               <h3>Machine learning</h3>
-              <p>Entrenar y evaluar modelos con Python en el curso de especialización y el máster. Primer proyecto: Precios-ML, con los datos reales de Eat-em.</p>
+              <p>Entrenar, servir y vigilar modelos con Python en el curso de especialización y el máster. Proyectos: Precios-ML, con los datos reales de Eat-em, y aforo-ml, servido con FastAPI y Docker.</p>
             </div>
           </div>
           <div class="learning-item">
@@ -183,15 +203,15 @@
       <span class="tray-stat-label">Experiencias</span>
     </div>
     <div class="tray-stat">
-      <span class="tray-stat-num"><i class="fa-brands fa-google" style="font-size:0.75em"></i></span>
-      <span class="tray-stat-label">Google AI Professional Certificate</span>
+      <span class="tray-stat-num">3</span>
+      <span class="tray-stat-label">Apps desplegadas</span>
     </div>
     <div class="tray-stat">
-      <span class="tray-stat-num">16+</span>
+      <span class="tray-stat-num">25+</span>
       <span class="tray-stat-label">Tecnologías</span>
     </div>
     <div class="tray-stat">
-      <span class="tray-stat-num">3</span>
+      <span class="tray-stat-num">4</span>
       <span class="tray-stat-label">Proyectos con IA y ML</span>
     </div>
   </div>
@@ -308,9 +328,11 @@
             <li>Curso de especialización nuevo en España, centrado en <strong>Inteligencia Artificial</strong></li>
             <li>Instalación, despliegue y puesta en producción de sistemas de IA</li>
             <li>Fundamentos de <strong>machine learning</strong></li>
+            <li>Prácticas: servicio de inferencia con <strong>FastAPI en Docker</strong> (imagen en Docker Hub), réplicas con Docker Compose y <strong>balanceo de carga con Nginx</strong></li>
+            <li>Puesta en producción segura: API key, modelo montado fuera de la imagen y usuario con permisos mínimos</li>
           </ul>
           <div class="tray-tags">
-            <span>IA</span><span>Machine learning</span><span>Despliegue</span><span>Sistemas</span>
+            <span>IA</span><span>Machine learning</span><span>Docker</span><span>Nginx</span><span>FastAPI</span><span>Linux</span>
           </div>
         </div>
       </div>
@@ -331,9 +353,11 @@
           <ul class="tray-bullets">
             <li>Máster online en <strong>Inteligencia Artificial y Big Data</strong></li>
             <li>Compaginado con el curso de especialización</li>
+            <li>Pipeline IoT en tiempo real: <strong>MQTT, Redpanda, Flink e InfluxDB</strong>, con detección de anomalías y previsión</li>
+            <li>Redes neuronales, sistemas expertos, PCA y clustering en cuadernos de Python</li>
           </ul>
           <div class="tray-tags">
-            <span>IA</span><span>Big Data</span><span>Online</span>
+            <span>IA</span><span>Big Data</span><span>Streaming</span><span>Flink</span><span>Online</span>
           </div>
         </div>
       </div>
@@ -433,7 +457,7 @@
     <div class="s-header" data-reveal>
       <div class="s-tag">// Proyectos</div>
       <h2 class="s-title">Proyectos con IA</h2>
-      <p class="s-sub">Dos apps reales con cuentas de usuario, base de datos, IA con salvaguardas y despliegue continuo, y un modelo de machine learning entrenado con sus datos.</p>
+      <p class="s-sub">Dos apps reales con cuentas de usuario, base de datos, IA con salvaguardas y despliegue continuo, y dos modelos de machine learning: uno entrenado con los datos reales de Eat-em y otro servido en producción con FastAPI, Docker y MLflow.</p>
     </div>
 
     <!-- Eat-em -->
@@ -561,6 +585,42 @@
       </div>
     </article>
 
+    <!-- aforo-ml -->
+    <article class="app-feature app-feature-rev" style="--accent:#1f66c9">
+      <div class="app-info" data-reveal>
+        <div class="app-head">
+          <span class="app-kicker">Proyecto 04 · ML en producción</span>
+        </div>
+        <h3 class="app-name">aforo-ml</h3>
+        <p class="app-tagline">¿Cuántos clientes entrarán en el bar cada hora?</p>
+        <p class="app-desc">El ciclo completo de un modelo en producción: datos, entrenamiento, registro de modelos, API, Docker, tests y CI. Los datos son sintéticos, con patrones realistas, para poder comprobar que el modelo aprende lo que debe.</p>
+        <ul class="app-features">
+          <li><i class="fa-solid fa-flask"></i><span><strong>MLflow</strong>: runs, métricas y registro de modelos. Un modelo nuevo solo pasa a <code>champion</code> si mejora al anterior en el mismo test</span></li>
+          <li><i class="fa-solid fa-plug"></i><span><strong>API FastAPI</strong> con <code>/predecir</code>, <code>/health</code> y <code>/recargar</code>: valida las fechas, avisa cuando extrapola y guarda cada predicción en un log</span></li>
+          <li><i class="fa-brands fa-docker"></i><span><strong>Docker</strong>: docker-compose con MLflow, entrenamiento y API, e imagen ligera desplegada en Render. Web en Vercel con el tiempo real de Granada</span></li>
+          <li><i class="fa-solid fa-vial-circle-check"></i><span><strong>Tests y CI</strong>: pytest y GitHub Actions, que además construye las dos imágenes Docker</span></li>
+        </ul>
+        <div class="app-stats">
+          <div><span class="app-stat-num">4,74</span><span class="app-stat-label">MAE en test (baseline: 5,97)</span></div>
+          <div><span class="app-stat-num">−21 %</span><span class="app-stat-label">error frente al baseline</span></div>
+          <div><span class="app-stat-num">9,8 %</span><span class="app-stat-label">crecimiento anual estimado (real: 10 %)</span></div>
+        </div>
+        <div class="app-stack">
+          <span>Python</span><span>LightGBM</span><span>MLflow</span><span>FastAPI</span><span>Docker</span><span>pytest</span><span>GitHub Actions</span><span>Render</span>
+        </div>
+        <div class="app-links">
+          <a href="https://aforo-ml-web.vercel.app" target="_blank" class="app-btn">Probar la demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://github.com/davidodo123/aforo-ml" target="_blank" class="app-btn app-btn-ghost"><i class="fa-brands fa-github"></i> Código</a>
+        </div>
+      </div>
+      <div class="app-visual" data-reveal data-delay="2">
+        <figure class="ml-chart">
+          <img src="aforo-ml.webp" alt="Demo de aforo-ml: previsión de 796 clientes un sábado, con la hora punta a las 14:00 (91 clientes)" width="1200" height="720" loading="lazy" decoding="async"/>
+          <figcaption>Demo en vivo. Si la API está dormida, la primera previsión tarda un minuto</figcaption>
+        </figure>
+      </div>
+    </article>
+
     <div class="s-header webs-head" data-reveal>
       <div class="s-tag">// Extra</div>
       <h2 class="s-title">Webs de front-end</h2>
@@ -660,13 +720,13 @@
           <div class="cc-val">davidodo123</div>
         </div>
       </a>
-      <div class="cc" style="cursor:default">
-        <div class="cc-icon"><i class="fa-solid fa-location-dot"></i></div>
+      <a href="https://www.linkedin.com/in/david-santiago-b46343368" target="_blank" rel="noopener" class="cc">
+        <div class="cc-icon"><i class="fa-brands fa-linkedin-in"></i></div>
         <div>
-          <div class="cc-label">Ubicación</div>
-          <div class="cc-val">Granada y provincia</div>
+          <div class="cc-label">LinkedIn</div>
+          <div class="cc-val">david-santiago-b46343368</div>
         </div>
-      </div>
+      </a>
     </div>
     <a href="mailto:davidsantiagoybermudez@gmail.com" class="big-cta" data-reveal data-delay="2">Escríbeme por email</a>
   </div>
@@ -675,7 +735,7 @@
 <!-- FOOTER -->
 <footer>
   <span>© 2026 David Santiago Bermúdez · Desarrollador · IA aplicada y datos · Granada</span>
-  <span>Hecho con HTML, CSS y ganas — <a href="https://github.com/davidodo123" target="_blank">github.com/davidodo123</a></span>
+  <span>Hecho con HTML, CSS y ganas — <a href="https://github.com/davidodo123" target="_blank">github.com/davidodo123</a> · <a href="https://www.linkedin.com/in/david-santiago-b46343368" target="_blank" rel="noopener">LinkedIn</a></span>
 </footer>
 
 <script src="script.js?v=14"></script>
